@@ -1,0 +1,23 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Environments
+venv/
+.venv/
+env/
+
+# Runtime files & media
+downloads/
+cache/
+raw_files/
+log.txt
+*.session
+*.session-journal
+
+# OS & IDE
+.DS_Store
+.idea/
+.vscode/
